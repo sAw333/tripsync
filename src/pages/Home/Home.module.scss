@@ -1,0 +1,71 @@
+@use "../../styles/abstracts/mixins" as *;
+
+.home {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  .backgroundImage {
+    width: 100%;
+    position: relative;
+    height: 40vh;
+    overflow: hidden;
+    h1 {
+      position: absolute;
+      top: 20%;
+      left: 50%;
+      font-size: var(--text-xl);
+      transform: translate(-50%, -50%);
+      color: var(--color-text-primary);
+      width: 100%;
+      text-align: center;
+    }
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .logo {
+    margin-bottom: var(--space-8);
+  }
+  h1 {
+    .gradientText {
+      font-weight: var(--font-bold);
+      background: var(--gradient-primary);
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+  p {
+    color: var(--color-text-secondary);
+    font-size: var(--text-m);
+    font-weight: var(--font-semibold);
+    margin-top: var(--space-4);
+  }
+  .searchInput {
+    margin-block: var(--space-6);
+  }
+  section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: var(--space-8);
+    margin-bottom: var(--space-8);
+    .feature {
+      @include flex-center;
+      flex-direction: column;
+      gap: var(--space-2);
+
+      i {
+        font-size: var(--text-xl);
+        font-weight: var(--font-medium);
+        color: var(--color-primary);
+      }
+      span {
+        font-weight: var(--font-semibold);
+        font-size: var(--text-xs);
+      }
+    }
+  }
+}
