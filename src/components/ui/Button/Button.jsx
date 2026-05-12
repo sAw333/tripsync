@@ -6,11 +6,13 @@ const Button = ({
   variant = "solid",
   color = "primary",
   className,
+  fullWidth = false,
   ...rest
 }) => {
   return (
     <button
       className={clsx(styles.btn, styles[variant], styles[color], className)}
+      style={{ width: fullWidth && "100%" }}
       {...rest}
     >
       {children}
