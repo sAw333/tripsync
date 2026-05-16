@@ -5,6 +5,8 @@ body {
   background: var(--color-bg);
   color: var(--color-text-primary);
   -webkit-font-smoothing: antialiased;
+  font-weight: var(--font-regular);
+  letter-spacing: 0.02em;
 }
 
 .section {

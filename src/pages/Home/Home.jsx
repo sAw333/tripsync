@@ -3,8 +3,17 @@ import Button from "../../components/ui/Button/Button";
 import Input from "../../components/ui/Input/Input";
 import BackgroundImg from "../../assets/landing-bg.png";
 import styles from "./Home.module.scss";
+import { useNavigate } from "react-router-dom";
 
 const Home = () => {
+  const navigate = useNavigate();
+
+  const handleExploreTrips = () => {
+    // Logic to navigate to the trips listing page
+    navigate("/login");
+    console.log("Explore Trips button clicked");
+  };
+
   return (
     <div className={styles.home}>
       <section className={styles.homeHeader}>
@@ -29,7 +38,7 @@ const Home = () => {
           placeholder="Search for trips..."
           name="Explore trips"
         />
-        <Button variant="solid" fullWidth>
+        <Button variant="solid" fullWidth onClick={handleExploreTrips}>
           Explore Trips
         </Button>
         <div className={styles.featuresDisplay}>

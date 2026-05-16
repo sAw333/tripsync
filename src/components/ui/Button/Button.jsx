@@ -5,6 +5,7 @@ const Button = ({
   children,
   variant = "solid",
   color = "primary",
+  type = "button",
   className,
   fullWidth = false,
   ...rest
@@ -13,6 +14,8 @@ const Button = ({
     <button
       className={clsx(styles.btn, styles[variant], styles[color], className)}
       style={{ width: fullWidth && "100%" }}
+      type={type}
+      aria-disabled={rest.disabled}
       {...rest}
     >
       {children}

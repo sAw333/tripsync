@@ -10,7 +10,7 @@ const Input = ({
   iconBefore,
   iconAfter,
   className,
-  inputClassName,
+  ...inputProps
 }) => {
   return (
     <div className={clsx(styles.inputGroup, className)}>
@@ -19,10 +19,12 @@ const Input = ({
         {iconBefore && <span className={styles.inputIcon}>{iconBefore}</span>}
         <input
           type={type}
-          className={clsx(styles.inputField, inputClassName)}
+          aria-label={label || placeholder}
+          className={clsx(styles.inputField, inputProps.className)}
           placeholder={placeholder}
           value={value}
           onChange={onChange}
+          {...inputProps}
         />
         {iconAfter && <span className={styles.inputIcon}>{iconAfter}</span>}
       </div>
