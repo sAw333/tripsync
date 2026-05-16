@@ -17,6 +17,10 @@ body {
   min-height: 100vh;
 }
 
+p {
+  margin: 0;
+}
+
 img,
 picture,
 svg,
@@ -46,4 +50,31 @@ a {
 ul,
 ol {
   list-style: none;
+}
+
+.react-tabs {
+  .react-tabs__tab-list {
+    display: flex;
+    border-bottom: 2px solid var(--color-border);
+    margin: 0;
+    transition: all 0.3s ease;
+    padding: var(--space-4) var(--space-4) 0;
+    .react-tabs__tab {
+      position: unset;
+      width: 100%;
+      font-size: var(--text-sm);
+      font-weight: var(--font-light);
+      text-align: center;
+      padding: var(--space-4);
+      color: var(--color-text-secondary);
+      cursor: pointer;
+      border: none;
+      &.react-tabs__tab--selected {
+        background: transparent;
+        font-weight: var(--font-bold);
+        border-bottom: 2px solid var(--color-secondary);
+        color: var(--color-secondary);
+      }
+    }
+  }
 }
